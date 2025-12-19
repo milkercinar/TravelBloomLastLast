@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelBloom - Dünyayı Keşfet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">TravelBloom</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Enter a destination or keyword (e.g. beach)">
+            <button id="btnSearch">Search</button>
+            <button id="btnClear">Clear</button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="social-media">
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="#">Instagram</a>
+        </div>
+        <div class="hero-content">
+            <h1>EXPLORE THE WORLD</h1>
+            <p>Kültürel derinlikleri ve dünyanın en güzel noktalarını bizimle keşfedin.</p>
+            <button class="book-now">Book Now</button>
+        </div>
+    </section>
+
+    <div id="results-container"></div>
+
+    <script src="travel_recommendation.js"></script>
+</body>
+</html>

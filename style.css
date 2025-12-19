@@ -1,0 +1,192 @@
+/* Temel Ayarlar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    /* Arka plan görseli - TravelBloom temasına uygun */
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1500');
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* Navigasyon Çubuğu (6 Puanlık Kısım) */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgba(0, 0, 0, 0.85);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2ecc71;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #2ecc71;
+}
+
+/* Arama Çubuğu */
+.search-container {
+    display: flex;
+    gap: 10px;
+}
+
+.search-container input {
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    width: 250px;
+    outline: none;
+}
+
+.search-container button {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+#btnSearch { background-color: #2ecc71; color: white; }
+#btnClear { background-color: #e74c3c; color: white; }
+
+.search-container button:hover {
+    transform: scale(1.05);
+}
+
+/* Ana İçerik (Hero Section) */
+.hero {
+    padding: 120px 50px;
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    max-width: 600px;
+}
+
+/* Sosyal Medya İkonları (Yönergede İstenen Kısım) */
+.social-icons {
+    margin-bottom: 30px;
+    display: flex;
+    gap: 20px;
+}
+
+.social-icons a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    border: 1px solid white;
+    padding: 8px 12px;
+    border-radius: 50%;
+    transition: all 0.3s;
+}
+
+.social-icons a:hover {
+    background: #2ecc71;
+    border-color: #2ecc71;
+}
+
+.book-now {
+    background-color: #2ecc71;
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.book-now:hover { background-color: #27ae60; }
+
+/* Arama Sonuçları Kart Tasarımı */
+#results-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 40px;
+    gap: 20px;
+}
+
+.result-card {
+    background: white;
+    color: #333;
+    width: 320px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+}
+
+.result-card:hover { transform: translateY(-10px); }
+
+.result-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.result-card div {
+    padding: 20px;
+}
+
+.result-card h3 { margin-bottom: 10px; color: #2c3e50; }
+
+/* About & Contact Sayfa Düzeni */
+.container {
+    background: rgba(0, 0, 0, 0.7);
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 15px;
+    width: 70%;
+    max-width: 900px;
+    border-left: 5px solid #2ecc71;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
